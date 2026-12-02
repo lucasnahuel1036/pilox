@@ -89,3 +89,6 @@ El sistema cuenta con tres paneles diferenciados según el rol del usuario:
   - Registro de asistencia de alumnos inscriptos.
 - **Perfil de Usuario (todos los roles):**
   - Edición de datos personales y cambio de contraseña desde `/perfil`.
+## Autor
+
+Desarrollado por **Lucas Nahuel Aguirre**.
